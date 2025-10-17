@@ -6,7 +6,6 @@ from sqlalchemy import pool
 from alembic import context
 
 from migration.db_models import Base
-# from migration.db_models import Users
 
 # this is the Alembic Config object, which provides
 # access to the values within the .ini file in use.
